@@ -31,7 +31,7 @@ min_lat=25;
 xlim([min_lon,max_lon])
 ylim([min_lat,max_lat])
 %%title({strcat('Effective Spectrum Usage [Frequency and Time]')})
-plot_google_map('maptype','terrain','APIKey','AIzaSyCgnWnM3NMYbWe7N4svoOXE7B2jwIv28F8') %%%Google's API key made by nick.matlab.error@gmail.com
+plot_google_map('maptype','terrain')
 pause(0.1)
     if tf_ignore_usp==1
         filename1=strcat('Effective_Federal_Usage_',temp_label,'.png');
@@ -83,7 +83,7 @@ min_lat=25;
 xlim([min_lon,max_lon])
 ylim([min_lat,max_lat])
 %%%%%%title({strcat('Effective Available Spectrum [Frequency and Time]')})
-plot_google_map('maptype','terrain','APIKey','AIzaSyCgnWnM3NMYbWe7N4svoOXE7B2jwIv28F8') %%%Google's API key made by nick.matlab.error@gmail.com
+plot_google_map('maptype','terrain')
 pause(0.1)
     if tf_ignore_usp==1
         filename1=strcat('Effective_Available_Spectrum_',temp_label,'.png');
